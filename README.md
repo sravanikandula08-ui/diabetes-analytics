@@ -1,6 +1,6 @@
 # 🩺 Diabetes Health Indicators Analytics & Risk Modeling (BRFSS 2015)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sravanikandula08-ui/diabetes-analytics/blob/main/Diabities.ipynb)
+[![Open In Colab](https://colab.research.google.com/github/sravanikandula08-ui/diabetes-analytics/blob/main/Diabities.ipynb)
 
 **End-to-End Exploratory Data Analysis, Classification Modeling, and SHAP Explainability on CDC BRFSS 2015 Healthcare Data**
 
@@ -86,7 +86,7 @@ Click the **Open In Colab** badge at the top of this README to launch `Diabities
 ### Run Locally
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/sravanikandula08-ui/diabetes-analytics.git](https://github.com/sravanikandula08-ui/diabetes-analytics.git)
+   git clone https://github.com/sravanikandula08-ui/diabetes-analytics.git
    cd diabetes-analytics
    ```
 2. **Install dependencies:**
