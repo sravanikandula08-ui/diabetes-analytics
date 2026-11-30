@@ -1,6 +1,6 @@
 # 🩺 Diabetes Health Indicators Analytics & Risk Modeling (BRFSS 2015)
 
-[![Open In Colab](https://colab.research.google.com/github/sravanikandula08-ui/diabetes-analytics/blob/main/Diabities.ipynb)
+[Open In Colab](https://colab.research.google.com/github/sravanikandula08-ui/diabetes-analytics/blob/main/Diabities.ipynb)
 
 **End-to-End Exploratory Data Analysis, Classification Modeling, and SHAP Explainability on CDC BRFSS 2015 Healthcare Data**
 
